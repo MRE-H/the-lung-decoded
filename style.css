@@ -1,0 +1,134 @@
+:root {
+  --navy: #0B1F3A;
+  --cyan: #22D3EE;
+  --coral: #FF6B5E;
+  --ink: #1a2433;
+  --paper: #ffffff;
+  --muted: #5b6b80;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 22px 0 18px;
+  border-bottom: 4px solid var(--cyan);
+}
+
+.brand {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.slogan {
+  margin: 4px 0 0;
+  color: var(--cyan);
+  font-size: 0.95rem;
+}
+
+.slogan-big {
+  color: var(--navy);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+main.wrap { padding-top: 28px; padding-bottom: 40px; }
+
+h1 {
+  font-size: 1.7rem;
+  line-height: 1.3;
+  color: var(--navy);
+  margin: 6px 0 16px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  color: var(--navy);
+  margin: 28px 0 8px;
+  border-left: 4px solid var(--coral);
+  padding-left: 10px;
+}
+
+.series {
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+.cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 0 0 18px;
+}
+
+.video {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  margin: 0 0 10px;
+  background: var(--navy);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+
+.episode-list { list-style: none; padding-left: 0; }
+.episode-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #e3e9f0;
+}
+.episode-list a {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--navy);
+  text-decoration: none;
+}
+.episode-list a:hover { color: var(--coral); }
+.episode-list .series { text-transform: none; letter-spacing: 0; }
+
+a { color: #0b5cad; }
+.watch a { font-weight: 600; }
+
+.site-footer {
+  background: var(--navy);
+  color: #cfd9e6;
+  padding: 18px 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.35rem; }
+  .brand { font-size: 1.25rem; }
+}
